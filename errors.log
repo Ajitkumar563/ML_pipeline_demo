@@ -1,0 +1,4 @@
+2026-04-21 10:26:40,605 - data_ingestion - ERROR - params.yaml file not found
+2026-04-21 10:26:40,605 - data_ingestion - ERROR - Pipeline failed: [Errno 2] No such file or directory: 'params.yaml'
+2026-04-21 10:27:56,238 - data_ingestion - ERROR - params.yaml file not found
+2026-04-21 10:27:56,238 - data_ingestion - ERROR - Pipeline failed: [Errno 2] No such file or directory: 'params.yaml'
