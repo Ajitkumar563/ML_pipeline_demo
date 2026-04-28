@@ -3,7 +3,7 @@ import pandas as pd
 import pickle
 
 from sklearn.ensemble import GradientBoostingClassifier
-import ymal
+import yaml
 
 params = yaml.safe_load(open('params.yaml'))['model_building']
 
